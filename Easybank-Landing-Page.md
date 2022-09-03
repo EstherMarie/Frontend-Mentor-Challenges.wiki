@@ -30,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Easybank Landing Page Components](https://github.com/EstherMarie/Frontend-Mentor-Challenges/tree/dev/src/components/easybank)
-- Live Site URL: [Easybank Landing Page](https://frontend-mentor-challenges-git-dev-esthermarie.vercel.app/easybank-landing-page)
+- Solution URL: [Easybank Landing Page Components](https://github.com/EstherMarie/Frontend-Mentor-Challenges/tree/main/src/components/easybank)
+- Live Site URL: [Easybank Landing Page](https://frontend-mentor-challenges-esthermarie.vercel.app/easybank-landing-page)
 
 ## My process
 
@@ -50,11 +50,18 @@ Users should be able to:
 
 ### What I learned
 
-- In this project, I tried to apply some SEO concepts I've been learning.
+This project has a lot of images, and it was very challenging to use the Image component from `Next.js`. I learned how to use the `layout` prop from next/image and how to Optimize Largest Contentful Paint of the banner image to improve the performance of the landing page. These for sure were great lessons to start learning more about performance.
 
 ### Continued development
 
-- Add transition or animation to header menu button.
+- Fix color contrast problems.
+- Add transition to header menu button.
+- Refactor code to make it more understandable.
+
+### Useful resources
+
+- [Optimize Largest Contentful Paint](https://web.dev/optimize-lcp/)
+- [next/image | Next.js](https://nextjs.org/docs/api-reference/next/image)
 
 ## Author
 
