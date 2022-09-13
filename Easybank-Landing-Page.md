@@ -10,8 +10,9 @@ This is a solution to the [Easybank landing page challenge on Frontend Mentor](h
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
+  - [What I learned](#what-i-
   - [Continued development](#continued-development)
+  - [Useful resources](#useful-resources)
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 
@@ -30,7 +31,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Easybank Landing Page Components](https://github.com/EstherMarie/Frontend-Mentor-Challenges/tree/main/src/components/easybank)
+- Solution URL: [Easybank Landing Page Components](https://www.frontendmentor.io/solutions/easybank-landing-page-react-nextjs-typescript-3WFWkZx2mG)
 - Live Site URL: [Easybank Landing Page](https://frontend-mentor-challenges-esthermarie.vercel.app/easybank-landing-page)
 
 ## My process
