@@ -31,7 +31,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Easybank Landing Page Components](https://www.frontendmentor.io/solutions/easybank-landing-page-react-nextjs-typescript-3WFWkZx2mG)
+- Solution URL: [Easybank Landing Page Solution](https://www.frontendmentor.io/solutions/easybank-landing-page-react-nextjs-typescript-3WFWkZx2mG)
 - Live Site URL: [Easybank Landing Page](https://frontend-mentor-challenges-esthermarie.vercel.app/easybank-landing-page)
 
 ## My process
