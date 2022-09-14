@@ -34,7 +34,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Advice Generator App Components](https://www.frontendmentor.io/solutions/advice-generator-app-with-react-typescript-nextjs-and-fetch-api-Nf-TFbfKub)
+- Solution URL: [Advice Generator App Solution](https://www.frontendmentor.io/solutions/advice-generator-app-with-react-typescript-nextjs-and-fetch-api-Nf-TFbfKub)
 - Live Site URL: [Advice Generator App](https://frontend-mentor-challenges-esthermarie.vercel.app/advice-generator-app)
 - [Figma](https://www.figma.com/file/L9aBWBHsFjWphDxthyDaER/Frontend-Mentor-Challenges?node-id=0%3A1)
 
