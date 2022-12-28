@@ -3,6 +3,7 @@ Welcome to the Frontend-Mentor-Challenges wiki!
 ## Challenges
 - [Advice Generator App](https://github.com/EstherMarie/Frontend-Mentor-Challenges/wiki/Advice-Generator-App)
 - [Easybank Landing page](https://github.com/EstherMarie/Frontend-Mentor-Challenges/wiki/Easybank-Landing-Page)
+- [Sunnyside Landing Page](https://github.com/EstherMarie/Frontend-Mentor-Challenges/wiki/Sunnyside-Landing-Page)
 
 ## Tech Stack and other features
 - React
